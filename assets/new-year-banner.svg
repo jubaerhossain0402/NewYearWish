@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <radialGradient id="bg"><stop stop-color="#172554"/><stop offset="1" stop-color="#080d1d"/></radialGradient>
+    <linearGradient id="gold"><stop stop-color="#fff3b0"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <g fill="none" stroke-linecap="round" stroke-width="3">
+    <g stroke="#fbbf24">
+      <path d="M190 120v-48 M190 120l-35-35 M190 120l35-35 M190 120h-48 M190 120h48 M190 120l-32 32 M190 120l32 32">
+        <animate attributeName="opacity" values=".15;1;.15" dur="2s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="190" cy="120" r="5" fill="#fbbf24"><animate attributeName="r" values="3;7;3" dur="2s" repeatCount="indefinite"/></circle>
+    </g>
+    <g stroke="#fb7185">
+      <path d="M1000 105v-52 M1000 105l-38-38 M1000 105l38-38 M1000 105h-54 M1000 105h54 M1000 105l-38 38 M1000 105l38 38">
+        <animate attributeName="opacity" values="1;.2;1" dur="2.6s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="1000" cy="105" r="5" fill="#fb7185"><animate attributeName="r" values="6;3;6" dur="2.6s" repeatCount="indefinite"/></circle>
+    </g>
+    <g stroke="#67e8f9">
+      <path d="M850 245v-35 M850 245l-25-25 M850 245l25-25 M850 245h-35 M850 245h35 M850 245l-25 25 M850 245l25 25">
+        <animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+  <g fill="#fde68a">
+    <circle cx="320" cy="65" r="2"/><circle cx="420" cy="280" r="2"/><circle cx="730" cy="65" r="2"/><circle cx="1080" cy="270" r="2"/><circle cx="95" cy="260" r="2"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial,Helvetica,sans-serif">
+    <text x="600" y="145" fill="#f8fafc" font-size="24" letter-spacing="8">A NEW BEGINNING</text>
+    <text x="600" y="218" fill="url(#gold)" font-size="68" font-weight="700" letter-spacing="3">HAPPY NEW YEAR</text>
+    <text x="600" y="267" fill="#cbd5e1" font-size="24" letter-spacing="12">2027</text>
+  </g>
+</svg>
