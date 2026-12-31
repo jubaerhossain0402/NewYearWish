@@ -1,6 +1,10 @@
 # NewYearWish
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/jubaerhossain0402/NewYearWish/main/assets/new-year-banner.svg" alt="Animated Happy New Year 2027 fireworks banner" width="100%">
+</p>
+
+<p align="center">
   <strong>A Bengali New Year greeting, wrapped in a little digital letter.</strong>
 </p>
 
@@ -61,10 +65,12 @@ You can publish the project with **GitHub Pages**:
 
 ```text
 NewYearWish/
+├── assets/
+│   └── new-year-banner.svg
 └── index.html
 ```
 
-The experience is currently self-contained in `index.html`, including its styles and scripts.
+The greeting experience is self-contained in `index.html`. The animated SVG banner is used at the top of this README.
 
 ## Author
 
